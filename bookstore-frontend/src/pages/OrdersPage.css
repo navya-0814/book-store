@@ -1,0 +1,11 @@
+/* OrdersPage.css */
+.orders-page { padding: var(--space-xl) 0; }
+.orders-page__title { font-family: var(--font-display); font-size: 2rem; margin-bottom: var(--space-xl); }
+.orders-page__empty { text-align: center; display: flex; flex-direction: column; align-items: center; gap: var(--space-lg); padding: var(--space-2xl); color: var(--muted); font-size: 1.1rem; }
+.orders-list { display: flex; flex-direction: column; gap: var(--space-md); }
+.order-row { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr auto; gap: var(--space-lg); padding: var(--space-lg); align-items: center; text-decoration: none; color: inherit; transition: all var(--duration) var(--ease); }
+.order-row:hover { transform: translateX(4px); border-color: var(--amber); }
+.order-row__label { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 2px; }
+.order-row__value { font-weight: 600; }
+.order-row__total { color: var(--amber-dark); }
+@media (max-width: 600px) { .order-row { grid-template-columns: 1fr 1fr; gap: var(--space-md); } }

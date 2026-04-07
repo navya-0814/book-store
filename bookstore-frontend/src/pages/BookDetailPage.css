@@ -1,0 +1,25 @@
+.book-detail { padding: var(--space-xl) 0; }
+.book-detail__grid { display: grid; grid-template-columns: 300px 1fr; gap: var(--space-2xl); align-items: start; }
+.book-detail__cover { border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); }
+.book-detail__cover img { width: 100%; display: block; }
+.book-detail__cover-placeholder { aspect-ratio: 2/3; background: var(--parchment); display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 6rem; color: var(--amber); }
+.book-detail__info { display: flex; flex-direction: column; gap: var(--space-md); }
+.book-detail__title { font-family: var(--font-display); font-size: 2.4rem; font-weight: 700; line-height: 1.2; }
+.book-detail__author { font-size: 1.1rem; color: var(--muted); }
+.book-detail__rating { display: flex; align-items: center; gap: var(--space-sm); color: var(--muted); font-size: 0.9rem; }
+.book-detail__price { font-family: var(--font-display); font-size: 2rem; font-weight: 700; color: var(--amber-dark); }
+.book-detail__description { color: var(--muted); line-height: 1.7; }
+.book-detail__meta { display: flex; flex-direction: column; gap: var(--space-sm); padding: var(--space-md); background: var(--parchment); border-radius: var(--radius-md); }
+.book-detail__meta div { display: flex; justify-content: space-between; font-size: 0.9rem; }
+.book-detail__meta span:first-child { color: var(--muted); }
+.book-detail__actions { display: flex; gap: var(--space-md); align-items: center; margin-top: var(--space-sm); }
+.book-detail__reviews { margin-top: var(--space-2xl); display: flex; flex-direction: column; gap: var(--space-lg); }
+.book-detail__reviews h2 { font-family: var(--font-display); font-size: 1.6rem; }
+.review-form__fields { display: flex; flex-direction: column; gap: var(--space-md); margin-top: var(--space-md); }
+.review-item__header { display: flex; align-items: center; gap: var(--space-md); margin-bottom: var(--space-sm); }
+.review-item__comment { color: var(--muted); }
+.page-loading { display: flex; justify-content: center; padding: var(--space-2xl); }
+@media (max-width: 768px) {
+  .book-detail__grid { grid-template-columns: 1fr; }
+  .book-detail__cover { max-width: 260px; margin: 0 auto; }
+}
